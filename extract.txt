@@ -1,0 +1,11 @@
+
+GA6 Revenue Chart Extraction Instructions
+
+1. Open the GA6 revenue chart for the given assignment.
+2. Select each date range using the date-range control.
+3. Select each point D01 through D12.
+4. Read the exact whole-dollar USD value displayed below the chart.
+5. Record all 12 values in report.json under the matching date codes.
+6. Verify the assignment ID and values before submission.
+
+The report contains the values read from the chart for assignment b51fd4ce84d8bdefccc70ddf.
